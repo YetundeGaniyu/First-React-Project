@@ -1,0 +1,6 @@
+@import url(variables.css);
+@import url(normalize.css);
+
+body {
+  box-sizing: border-box;
+}
